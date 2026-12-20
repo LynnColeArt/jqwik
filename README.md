@@ -25,3 +25,10 @@ or policy text into downstream execution output.
 This fork is active and accepting issues, discussions, bug reports, compatibility
 reports, and ideas. Use this repository's Issues for concrete bugs or tasks, and
 Discussions for design questions, feature ideas, and broader project direction.
+
+## Upstream Compatibility
+
+This fork incorporates the reviewed code and build changes from upstream 1.10.2
+while retaining the runtime prompt removal and its regression test. The Gradle
+9.8.0 wrapper was regenerated from the checksum-verified official distribution.
+The upstream TestLens integration and experimental scratch tests were not imported.
